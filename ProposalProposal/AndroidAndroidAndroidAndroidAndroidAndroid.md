@@ -79,7 +79,7 @@ iOSiOSandroidandroid
 AndroidAndroidAndroidiOSiOSandroidandroidandroidandroid
 6262
 ProposalProposal
-AndroidAndroidAndroid
+AndroidAndroidAndroidHarmonyOSHarmonyOS
 iOSiOS
 
 
