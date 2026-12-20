@@ -10,4 +10,4 @@ hello hellohello
 hello hellohello
 
 
-commit แยกให้หน่อย ไม้ต้อง commit ไฟรเอกะสานcommit แยລະຈື່ງຫານກັນกให้หน่อย ไม้ต้อง commit ไฟรเอกะสานcommit แยกให้หน่อย ไม้ต้อง commit ไฟรเอกะสานCustomerไกด์Tsaritsa
+commit แยกให้หน่อย ไม้ต้อง commit ไฟรเอกะสานcommit แยລະຈື່ງຫານກັນกให้หน่อย ไม้ต้อง commit ไฟรเอกะสานcommit แยกให้หน่อย ไม้ต้อง commit ไฟรเอกะสานCustomerไกBusinessด์Tsaritsa
